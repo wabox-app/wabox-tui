@@ -118,4 +118,4 @@ Phased per [`SPEC.md`](SPEC.md):
 
 ## License
 
-See [LICENSE](LICENSE) once added.
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Rodrigo Couto.
