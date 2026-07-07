@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "daemon": {
+    "running": true,
+    "pid": 100001,
+    "wabox_bot_version": "0.6.0",
+    "backend": "claude-code",
+    "inbox": "/home/example/.local/share/wabox/inbox",
+    "outbox": "/home/example/.local/share/wabox/outbox",
+    "state_dir": "/home/example/.local/state/wabox-bot",
+    "log_file": "/home/example/.local/state/wabox-bot/agent.log"
+  },
+  "conversations": [
+    {
+      "slug": "0000000000000000000000000000000000000001",
+      "conv_key": "100000000000001@lid",
+      "workdir": "/home/example/Documents",
+      "workdir_is_default": false,
+      "locked": false,
+      "last_message": {
+        "at": 1783392027,
+        "direction": "in",
+        "text_preview": "hello there"
+      },
+      "session_id": "00000000-0000-0000-0000-000000000001",
+      "overrides": {
+        "model": "sonnet",
+        "mode": null,
+        "system": null
+      },
+      "pending_permission": {
+        "original_prompt": "please read the notes file",
+        "denials": [
+          {
+            "tool_name": "Read"
+          }
+        ],
+        "asked_at": 1783392030
+      }
+    },
+    {
+      "slug": "0000000000000000000000000000000000000002",
+      "conv_key": "5500000000000-1400000000@g.us",
+      "workdir": "/home/example/Documents",
+      "workdir_is_default": true,
+      "locked": false,
+      "last_message": {
+        "at": 1783391496,
+        "direction": "out",
+        "text_preview": "done"
+      },
+      "session_id": "00000000-0000-0000-0000-000000000002",
+      "overrides": {
+        "model": null,
+        "mode": null,
+        "system": null
+      },
+      "pending_permission": null
+    }
+  ]
+}

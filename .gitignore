@@ -1,0 +1,12 @@
+# Build output
+/wabox-tui
+/dist/
+
+# Go
+*.test
+*.out
+coverage.*
+
+# Editor / OS
+.DS_Store
+*.swp

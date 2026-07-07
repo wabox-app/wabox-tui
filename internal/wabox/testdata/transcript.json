@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "slug": "0000000000000000000000000000000000000001",
+  "conv_key": "100000000000001@lid",
+  "keep_processed": true,
+  "total": 5,
+  "count": 5,
+  "turns": [
+    {
+      "at": 1783392020,
+      "direction": "in",
+      "id": "AAAAAAAAAAAAAAAAAAAA",
+      "name": "Example User",
+      "text": "/clear",
+      "media": null
+    },
+    {
+      "at": 1783392021,
+      "direction": "out",
+      "id": "AAAAAAAAAAAAAAAAAAAA",
+      "name": null,
+      "text": "Conversation cleared. The next message starts a fresh session.",
+      "media": null
+    },
+    {
+      "at": 1783392027,
+      "direction": "in",
+      "id": "BBBBBBBBBBBBBBBBBBBB",
+      "name": "Example User",
+      "text": "hello there",
+      "media": null
+    },
+    {
+      "at": 1783392028,
+      "direction": "out",
+      "id": null,
+      "name": null,
+      "text": "",
+      "media": null
+    },
+    {
+      "at": 1783392034,
+      "direction": "out",
+      "id": null,
+      "name": null,
+      "text": "Hi! How can I help you today?",
+      "media": null
+    }
+  ]
+}
